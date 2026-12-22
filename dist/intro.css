@@ -1,0 +1,16 @@
+[hidden]{display:none!important}
+html.loading{overflow:hidden}
+.loading .intro,.loading .art,.loading .art img,.loading .art b{animation-play-state:paused}
+#curtain{position:fixed;inset:0;z-index:100;display:grid;place-items:center;color:white;isolation:isolate;overflow:hidden}
+.shutter{position:absolute;inset:0 0 50%;background:radial-gradient(ellipse 45% 94% at 50% 100%,#3c050c 0%,#140608 50%,#050506 100%)}
+.shutter.lower{inset:50% 0 0;transform:scaleY(-1)}
+.instrument{width:min(76vw,58vh,480px);aspect-ratio:1;position:relative;display:grid;place-items:center;container-type:inline-size}
+.instrument svg{width:100%;height:100%;position:absolute;overflow:visible;stroke-linecap:butt}
+#comet,#meter{filter:drop-shadow(0 0 6px #ff132d) drop-shadow(0 0 14px #ff001a)}
+.readout{display:flex;align-items:baseline;gap:1.5cqw;line-height:1;transform:translateY(-10%);font-variant-numeric:tabular-nums}
+.readout strong{font-size:23cqw;letter-spacing:-.08em;font-weight:700}
+.readout span{font-size:7cqw;color:#ff4050;font-weight:600}
+.signature{position:absolute;top:64%;font-weight:700;font-size:4.5cqw;letter-spacing:-.05em}
+.signature span{color:#ff374a}
+.beam{position:absolute;width:100%;height:2px;opacity:0;background:linear-gradient(90deg,transparent,#ff1127 25%,white,#ff1127 75%,transparent);box-shadow:0 0 20px red}
+#skipIntro{position:fixed;right:24px;bottom:max(24px,env(safe-area-inset-bottom));color:white;background:#11090be0;border:1px solid #ffffff38;border-radius:32px;padding:9px 18px;font-size:14px}

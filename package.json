@@ -1,1 +1,1 @@
-{"name":"sivasuriya-portfolio-v2","version":"2.0.0","private":true,"scripts":{"test":"node test.cjs"},"devDependencies":{"playwright-core":"1.66.1"}}
+{"name":"sivasuriya-portfolio-v2","version":"2.1.0","private":true,"scripts":{"test":"node test.cjs"},"devDependencies":{"playwright-core":"1.66.1"}}

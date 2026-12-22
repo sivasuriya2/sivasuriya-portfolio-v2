@@ -4,6 +4,8 @@
 
 My portfolio for QA, technical support and customer support roles. It covers my work at M2P Fintech, ThirdSpace, Deepfake Detection and CreaHub.
 
+The opening animation counts from 0 to 100 in three seconds. Select **Skip intro** or press **Escape** to go straight to the page. Direct links to sections and browsers with reduced motion enabled skip it automatically.
+
 ## Run locally
 
 Open `dist/index.html` in a browser. The HTML, CSS, JavaScript, font, artwork and public résumé are all in `dist/`. No build step is required.
