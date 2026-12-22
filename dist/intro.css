@@ -13,4 +13,4 @@ html.loading{overflow:hidden}
 .signature{position:absolute;top:64%;font-weight:700;font-size:4.5cqw;letter-spacing:-.05em}
 .signature span{color:#ff374a}
 .beam{position:absolute;width:100%;height:2px;opacity:0;background:linear-gradient(90deg,transparent,#ff1127 25%,white,#ff1127 75%,transparent);box-shadow:0 0 20px red}
-#skipIntro{position:fixed;right:24px;bottom:max(24px,env(safe-area-inset-bottom));color:white;background:#11090be0;border:1px solid #ffffff38;border-radius:32px;padding:9px 18px;font-size:14px}
+#skipIntro{position:fixed;right:24px;top:max(24px,env(safe-area-inset-top));color:white;background:#11090be0;border:1px solid #ffffff38;border-radius:32px;padding:9px 18px;font-size:14px}

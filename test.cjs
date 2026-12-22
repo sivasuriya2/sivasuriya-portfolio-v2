@@ -9,8 +9,18 @@ await intro.waitForFunction(()=>document.querySelector('#count').textContent==='
 await intro.waitForSelector('#curtain',{state:'hidden',timeout:3000})
 assert(await intro.evaluate(()=>!document.querySelector('main').inert))
 await intro.reload()
+// Simulate the badge inserted by the free host, which can intercept taps.
+await intro.evaluate(()=>{
+  const badge=document.createElement('div')
+  badge.id='nl-badge-frame'
+  badge.style.cssText='position:fixed;right:0;bottom:0;width:197px;height:64px;z-index:9999'
+  document.body.append(badge)
+})
 await intro.click('#skipIntro',{timeout:2500})
 assert(await intro.isHidden('#curtain'))
+await intro.locator('#home').evaluate(el=>window.scrollTo({top:el.offsetHeight-innerHeight,behavior:'instant'}))
+await intro.click('#sound',{timeout:2500})
+assert.equal(await intro.getAttribute('#sound','aria-pressed'),'true')
 await intro.reload()
 await intro.keyboard.press('Escape')
 assert(await intro.isHidden('#curtain'))

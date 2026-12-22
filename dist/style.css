@@ -120,3 +120,7 @@ article,.skills{padding:20px}.cover{max-height:320px}
 @media(max-width:380px){.actions .btn{padding:12px;font-size:.78rem}.clock strong{display:block}.btn{font-size:.86rem}nav a{padding:8px 2vw}}
 .art img[src]{filter:url(#crystal) drop-shadow(0 22px 30px #ff001e35)}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Leave room for Netlify's public badge without obscuring controls. */
+body:has(#nl-badge-frame) .base{bottom:74px}
+body:has(#nl-badge-frame) #home{padding-bottom:145px}
